@@ -1,0 +1,67 @@
+[
+  {
+    "name": "mixed",
+    "args": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "mean_delta": 0,
+      "wins": 1,
+      "ties": 1,
+      "losses": 1
+    }
+  },
+  {
+    "name": "gain",
+    "args": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0.5
+      ]
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "mean_delta": 0.75,
+      "wins": 2,
+      "ties": 0,
+      "losses": 0
+    }
+  },
+  {
+    "name": "lengths",
+    "args": [
+      [
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  },
+  {
+    "name": "empty",
+    "args": [
+      [],
+      []
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  }
+]

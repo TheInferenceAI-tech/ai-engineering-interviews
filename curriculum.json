@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "repository": "ai-engineering-interviews",
+  "edition": "0.1.0",
+  "python": ">=3.11",
+  "lessons": [
+    {
+      "id": "01",
+      "title": "Capacity starts with units and assumptions",
+      "function": "capacity_plan",
+      "lecture": "lessons/01-capacity-plan.md",
+      "exercise": "exercises/01_capacity_plan.py",
+      "cases": "cases/01_capacity_plan.json"
+    },
+    {
+      "id": "02",
+      "title": "Derive when a cache pays for itself",
+      "function": "cache_break_even",
+      "lecture": "lessons/02-cache-break-even.md",
+      "exercise": "exercises/02_cache_break_even.py",
+      "cases": "cases/02_cache_break_even.json"
+    },
+    {
+      "id": "03",
+      "title": "Detect a changed distribution without inventing a cause",
+      "function": "total_variation",
+      "lecture": "lessons/03-total-variation.md",
+      "exercise": "exercises/03_total_variation.py",
+      "cases": "cases/03_total_variation.json"
+    },
+    {
+      "id": "04",
+      "title": "Report regressions as well as an average gain",
+      "function": "paired_delta",
+      "lecture": "lessons/04-paired-delta.md",
+      "exercise": "exercises/04_paired_delta.py",
+      "cases": "cases/04_paired_delta.json"
+    }
+  ]
+}

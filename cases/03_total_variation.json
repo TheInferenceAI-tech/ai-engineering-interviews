@@ -1,0 +1,77 @@
+[
+  {
+    "name": "identical",
+    "args": [
+      [
+        0.2,
+        0.8
+      ],
+      [
+        0.2,
+        0.8
+      ]
+    ],
+    "tolerance": 1e-08,
+    "expected": 0
+  },
+  {
+    "name": "disjoint",
+    "args": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "tolerance": 1e-08,
+    "expected": 1
+  },
+  {
+    "name": "partial",
+    "args": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.2,
+        0.8
+      ]
+    ],
+    "tolerance": 1e-08,
+    "expected": 0.3
+  },
+  {
+    "name": "not_normalized",
+    "args": [
+      [
+        1,
+        1
+      ],
+      [
+        0.5,
+        0.5
+      ]
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  },
+  {
+    "name": "negative",
+    "args": [
+      [
+        -0.1,
+        1.1
+      ],
+      [
+        0.5,
+        0.5
+      ]
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  }
+]

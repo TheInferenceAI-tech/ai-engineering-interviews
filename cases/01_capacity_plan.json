@@ -1,0 +1,48 @@
+[
+  {
+    "name": "replicas",
+    "args": [
+      20,
+      0.1,
+      0.5
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "offered_load": 2,
+      "replicas": 4
+    }
+  },
+  {
+    "name": "zero_arrivals",
+    "args": [
+      0,
+      0.2,
+      0.7
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "offered_load": 0,
+      "replicas": 0
+    }
+  },
+  {
+    "name": "unstable_target",
+    "args": [
+      10,
+      0.1,
+      1
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  },
+  {
+    "name": "negative_arrivals",
+    "args": [
+      -1,
+      0.1,
+      0.7
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  }
+]
