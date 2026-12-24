@@ -26,6 +26,9 @@ No dependency installation or account is required. `--solutions` should print 4 
 
 ## Curriculum
 
+![Learning path: calculate, then design, then defend decisions](assets/learning-path.svg)
+
+
 Each unit follows **understand → implement → test → explain**. Read in order or choose a unit whose prerequisites you can already demonstrate.
 
 | Unit | Lecture and worked example | Exercise | Test contract |
@@ -34,6 +37,13 @@ Each unit follows **understand → implement → test → explain**. Read in ord
 | 02 | [Derive when a cache pays for itself](lessons/02-cache-break-even.md) | [Implement](exercises/02_cache_break_even.py) | [Cases](cases/02_cache_break_even.json) |
 | 03 | [Detect a changed distribution without inventing a cause](lessons/03-total-variation.md) | [Implement](exercises/03_total_variation.py) | [Cases](cases/03_total_variation.json) |
 | 04 | [Report regressions as well as an average gain](lessons/04-paired-delta.md) | [Implement](exercises/04_paired_delta.py) | [Cases](cases/04_paired_delta.json) |
+
+## Explore these ideas on InferenceAI
+
+These related pages extend the local material; the website exercises can have different inputs and test contracts.
+
+- [Explore worked interview questions](https://theinferenceai.tech/interview-articles)
+- [Build a portfolio project](https://theinferenceai.tech/projects)
 
 ## How to practice
 
